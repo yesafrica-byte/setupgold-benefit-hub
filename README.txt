@@ -1,0 +1,1 @@
+Overwrite benefit-engine.js in repository root. Deploy Pages, then replace Blogger hub body with SetupGold_V203_EXTERNAL.txt. Other files unchanged. New-tab navigation cannot fix server redirects.
