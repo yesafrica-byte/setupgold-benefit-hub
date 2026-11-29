@@ -1,1 +1,1 @@
-window.SG_LINKS={"b01": "https://www.setupgold.com/2026/11/blog-post.html"};
+window.SG_LINKS={"b01": "https://www.setupgold.com/2026/11/national-pension-normal-retirement-age.html"};
