@@ -1,1 +1,1 @@
-window.SG_CONFIG={postURL:"https://www.setupgold.com/2026/11/age-based-welfare-health-benefits.html",version:"1.1.0"};
+window.SG_CONFIG={postURL:"https://www.setupgold.com/2026/11/age-based-welfare-health-benefits.html",version:"2.0.0"};

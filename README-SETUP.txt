@@ -1,1 +1,1 @@
-V1.1: 기존 GitHub main/root에 덮어쓰기. Pages 배포 완료 후 Blogger HTML 전체를 blogger-embed.html로 교체. 기존 썸네일 별도 유지. 원본 URL config에 반영. 홈 화면 추가는 원본 페이지 브라우저 메뉴 사용. GitHub 런처는 리디렉션이며 설치 보장 없음. 기존 저장 키 유지.
+V2.0: 기존 main/root에 업로드. Blogger 본문은 blogger-embed.html 전체 교체. 별도 썸네일 유지. GitHub Pages 배포 확인 후 적용. benefit-links.js에 발행 확인된 URL만 등록; Blogger 링크 스크립트 버전 갱신. FULL은 외부 연결 없는 대안. 기존 저장 키 유지. 정책 데이터 미검증. 실제 브라우저/PWA 설치 미검증. GitHub 런처 설치 후 standalone 실행 시 원본으로 이동하며 외부 도메인 이동 시 브라우저로 전환될 수 있음.
