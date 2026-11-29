@@ -1,0 +1,1 @@
+benefit-data.js 각 항목의 min/max/description/source/article/verified 수정. null은 기준 미확정. 검증일은 실제 확인일만 YYYY-MM-DD로 입력. 지역별 상세 조건은 별도 데이터 확장 필요. SOURCE-REGISTER.csv와 정적 본문도 동기화. 변경 시 외부 코드 버전 쿼리 갱신. 국민연금 출생연도 계산은 engine limits 함수에서 관리. 매년 1월 및 절기·정책 변경 시 검증. 개인정보 입력값은 공유하지 않음.

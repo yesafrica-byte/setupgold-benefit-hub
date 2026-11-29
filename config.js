@@ -1,0 +1,1 @@
+window.SG_CONFIG={postURL:"",version:"1.0.0"};
